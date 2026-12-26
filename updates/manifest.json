@@ -1,24 +1,29 @@
 {
   "schemaVersion": 1,
-  "releaseId": "0.1.4.161-alpha-windows-x64",
+  "releaseId": "0.1.4.327-alpha+1439.gf9ff323-windows-x64",
   "distributionId": "public",
-  "version": "0.1.4.161-alpha",
+  "version": "0.1.4.327-alpha+1439.gf9ff323",
   "channel": "alpha",
-  "publishedAt": "2026-09-11T23:37:16.7121018+00:00",
+  "publishedAt": "2026-12-26T20:40:30.1442693+00:00",
   "minimumVersion": "0.1.4.0",
-  "notes": "TORchIM security-focused alpha release with bundled Tor 0.4.9.12.",
+  "notes": "# TORchIM 0.1.4.327 — Alpha\n\n## Plugin Manager\n\n- Manage plugin installation, permissions, updates, rollback and removal from Settings.\n- Clearer plugin status and available-version information.\n- Healthy installed plugins remain visible in Installed when the plugin catalog is unavailable or has expired.\n- Supported informational catalogs can open without enabling plugin execution.\n\n## Darknet Link Catalog\n\n- Support for DLC 1.0.0 Stable as a separate plugin. The catalog has expanded from 39 to 322 resources (+283 entries).\n- Search and filter resources by category, tag and text.\n- Improved catalog loading performance.\n- Collapsible tags and saved sidebar expansion state.\n- Catalog cards and accents follow the selected interface theme.\n- Improved address layout and expandable verification details.\n- Improved handling of links opened in Tor Browser.\n\n## Tor Connectivity\n\n- Added WebTunnel and Snowflake connection options.\n- Improved bridge validation and connection diagnostics.\n- Added optional fallback between configured connection methods.\n- Clearer country-exclusion settings and warnings about conflicts with bridges.\n- Improved network route display.\n\n## Chats and Profiles\n\n- Improved message delivery/read indicators and presence updates.\n- Added emoji reactions for P2P chats.\n- Fixed unread-message icons and temporary-group system messages.\n- Added password unlock as an alternative to PIN unlock.\n- Viewing the recovery phrase or exporting its QR code requires the current PIN or password.\n- Added unlock attempt limits.\n- Improved separation of local data when restoring a different profile.\n- Improved translations on startup and unlock screens.\n\n## Updates and Interface\n\n- Added update-server selection and support for Onion 1. This server is currently operating in test mode and may not always be available.\n- Improved download-state restoration when reopening Settings.\n- Clearer messages when the installed version is up to date.\n- Improved Services navigation, Settings layout and theme consistency.\n\n## Compatibility\n\n- Improved P2P chat security. Older messenger versions using the previous chat protocol are not compatible with P2P chats in this release.\n- DLC 1.0.0 is a separate stable plugin release; the messenger remains Alpha.\n- Back up important local data before updating.\r\n",
   "artifact": {
     "platform": "windows",
     "architecture": "x64",
     "packageType": "app-image-zip",
-    "fileName": "TORchIM-0.1.4.161-alpha-portable-win.zip",
-    "size": 164089481,
-    "sha256": "d1b3bb7af7c50f59a31585072c89278907bd7003fb116f75d2e09a3d0a62ad90",
+    "fileName": "TORchIM-0.1.4.327-alpha-portable-win.zip",
+    "size": 173515838,
+    "sha256": "a93b280fdc5ee9049b7f340258b47bb41a0c02ab7d69d9b9ee9dd6ff27615039",
     "mirrors": [
       {
         "id": "github",
         "priority": 100,
-        "url": "https://github.com/architector-dev/TORchIM-public/releases/download/v0.1.4.161/TORchIM-0.1.4.161-alpha-portable-win.zip"
+        "url": "https://github.com/architector-dev/TORchIM-public/releases/download/v0.1.4.327/TORchIM-0.1.4.327-alpha-portable-win.zip"
+      },
+      {
+        "id": "onion-1",
+        "priority": 150,
+        "url": "http://5a24ioagytrdgkwxp2kckt6c62rbiq4qz42ifskf5oqtux5tg3v52mad.onion/windows/TORchIM-0.1.4.327-alpha-portable-win.zip"
       }
     ]
   }
