@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-03T15:57:29.1588124+00:00",
-  "expiresAt": "2026-10-10T15:57:29.1588124+00:00",
+  "generatedAt": "2026-12-26T19:37:25.0346408+00:00",
+  "expiresAt": "2027-01-25T19:37:25.0346408+00:00",
   "publisherKeys": [
     {
       "keyId": "torchim-official-plugins-2026-01",
@@ -9,62 +9,13 @@
       "trust": "official",
       "publicKey": "MCowBQYDK2VwAyEAw1FQSojbudNC8sHpBRjUi8gUmu1yqdXwafcvZdzospQ=",
       "replacesKeyId": "",
-      "validFrom": "2026-09-13T15:22:15.4203703+00:00",
+      "validFrom": "2026-09-13T17:22:15.4203703+02:00",
       "validUntil": "",
       "revokedAt": "",
       "revocationReason": ""
     }
   ],
   "plugins": [
-    {
-      "id": "org.torchim.darknet-link-catalog",
-      "name": "Darknet Link Catalog",
-      "summary": "Browse darknet and web link references with Tor reachability checks. Open from Services -> DLC.",
-      "version": "0.1.0-alpha.6",
-      "channel": "alpha",
-      "publisherKeyId": "torchim-official-plugins-2026-01",
-      "trust": "official",
-      "packageSha256": "6653914e4e2fdbd52f13b295934c6411ef64f22278c83bb264d0239106a5b053",
-      "size": 26984,
-      "mirrors": [
-        {
-          "id": "primary",
-          "url": "https://github.com/architector-dev/TORchIM-public/releases/download/plugin-org.torchim.darknet-link-catalog-v0.1.0-alpha.6/org.torchim.darknet-link-catalog-0.1.0-alpha.6.tplugin"
-        }
-      ],
-      "compatibility": {
-        "hostMin": "0.1.4.0",
-        "hostMax": "0.x",
-        "api": "1"
-      },
-      "permissions": [
-        {
-          "id": "ui.service",
-          "risk": "low",
-          "reason": "Shows Darknet Link Catalog in the Services sidebar."
-        },
-        {
-          "id": "ui.panel",
-          "risk": "low",
-          "reason": "Shows catalog details and link actions inside TORchIM."
-        },
-        {
-          "id": "network.tor",
-          "risk": "medium",
-          "reason": "Checks onion and web endpoint reachability through the local Tor SOCKS proxy."
-        }
-      ],
-      "dependencies": [
-        {
-          "id": "org.torchim.onion-check",
-          "version": "0.1.0-alpha.1",
-          "optional": true
-        }
-      ],
-      "conflicts": [],
-      "minimumSafeVersion": "0.1.0-alpha.6",
-      "revoked": false
-    },
     {
       "id": "org.torchim.diagnostics",
       "name": "SDK Diagnostics",
@@ -135,6 +86,90 @@
       "conflicts": [],
       "minimumSafeVersion": "0.1.0-alpha.1",
       "revoked": false
+    },
+    {
+      "id": "org.torchim.darknet-link-catalog",
+      "name": "Darknet Link Catalog",
+      "summary": "Informational link catalog with categories, tags and Tor reachability checks. Open from Services -> DLC.",
+      "version": "1.0.0",
+      "channel": "stable",
+      "publisherKeyId": "torchim-official-plugins-2026-01",
+      "trust": "official",
+      "packageSha256": "8ea5c6d853da3efac64eb560bef36b2c1049607fa584a6ff85e79ce13e9f4672",
+      "size": 488934,
+      "mirrors": [
+        {
+          "id": "primary",
+          "url": "https://github.com/architector-dev/TORchIM-public/releases/download/plugin-org.torchim.darknet-link-catalog-v1.0.0/org.torchim.darknet-link-catalog-1.0.0.tplugin"
+        },
+        {
+          "id": "onion-1",
+          "url": "http://5a24ioagytrdgkwxp2kckt6c62rbiq4qz42ifskf5oqtux5tg3v52mad.onion/plugins/desktop/org.torchim.darknet-link-catalog-1.0.0.tplugin"
+        }
+      ],
+      "compatibility": {
+        "hostMin": "0.1.4.314-alpha",
+        "hostMax": "0.x",
+        "api": "1"
+      },
+      "permissions": [
+        {
+          "id": "ui.service",
+          "risk": "low",
+          "reason": "Shows Darknet Link Catalog in the Services sidebar."
+        },
+        {
+          "id": "ui.panel",
+          "risk": "low",
+          "reason": "Shows catalog details and link actions inside TORchIM."
+        },
+        {
+          "id": "network.tor",
+          "risk": "medium",
+          "reason": "Checks onion and web endpoint reachability through the local Tor SOCKS proxy."
+        },
+        {
+          "id": "storage.local",
+          "risk": "low",
+          "reason": "Keep personal bookmarks across plugin updates."
+        },
+        {
+          "id": "asset.read",
+          "risk": "low",
+          "reason": "Read the bundled catalog from the signed plugin package."
+        },
+        {
+          "id": "files.import",
+          "risk": "medium",
+          "reason": "Import bookmarks from an HTML file you select."
+        },
+        {
+          "id": "files.export",
+          "risk": "medium",
+          "reason": "Save selected bookmarks to an HTML file you select."
+        },
+        {
+          "id": "clipboard.write",
+          "risk": "low",
+          "reason": "Copy addresses and verification text when requested."
+        },
+        {
+          "id": "external.open",
+          "risk": "medium",
+          "reason": "Open a selected address in the external browser."
+        }
+      ],
+      "dependencies": [
+        {
+          "id": "org.torchim.onion-check",
+          "version": "0.1.0-alpha.1",
+          "optional": true
+        }
+      ],
+      "conflicts": [],
+      "minimumSafeVersion": "1.0.0",
+      "revoked": false,
+      "shortName": "DLC"
     }
   ],
   "revocations": []
