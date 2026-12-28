@@ -1,6 +1,12 @@
 {
   "items": [
     {
+      "badge": "alpha release",
+      "title": "TORchIM 0.1.4.327 Alpha",
+      "body": "New Plugin Manager, improved Tor connectivity and P2P chat security, emoji reactions and password unlock. DLC 1.0 Stable expands the catalog from 39 to 322 resources (+283). Older messenger versions using the previous chat protocol need to update.",
+      "effect": "pulse"
+    },
+    {
       "badge": "security update",
       "title": "TORchIM 0.1.4.161 Alpha",
       "body": "This release updates the bundled Tor client to 0.4.9.12, which addresses a series of high-severity security issues reported by the Tor Project. Updating is strongly recommended. Portable Windows x64 builds were manually tested on Windows 10 and Windows 11.",
